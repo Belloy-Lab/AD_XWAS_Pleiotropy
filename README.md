@@ -57,6 +57,9 @@ All external datasets used for pleiotropy analyses are publicly available:
 | Hormone exposure traits (UK Biobank)   | https://www.ukbiobank.ac.uk/                     |
 | Global Lipids Genetics Consortium (GLGC) | https://csg.sph.umich.edu/willer/public/glgc-lipids2021/results/chrx_summary_stats/  |
 | Brain MRI XWAS (Jiang et al.)  | https://zenodo.org/records/12676622                    |
+| Cognitive resilience (Eissman et al.)  | https://dss.niagads.org/datasets/ng00161/                   |
+| Memory (Eissman et al.)  | https://dss.niagads.org/datasets/ng00160/                   |
+| Braak stage  | https://zenodo.org/records/24015963                   |
 
 ---
 
@@ -66,7 +69,7 @@ Publicly available xQTL resources include:
 | Datasource | Link                                          |
 |------------|-----------------------------------------------|
 | Wingo et al. DLPFC pQTL/eQTL                         | https://www.synapse.org/Synapse:syn51150434/wiki/621280 |
-| Fujita et al. single-cell brain eQTL data            | https://www.synapse.org/Synapse:syn52335807  |
+| Zeng et al. single-cell brain eQTL data            | https://genexplore.wustl.edu/phenotypes  |
 | eQTL Catalogue (GTEx v8, CommonMind, et.c eQTL/sQTL) | https://www.ebi.ac.uk/eqtl/Data_access/      |
 
 ---
